@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NeoStudio - Digital Excellence</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-animation">
+      <div class="loading-logo">
+        <div class="logo-circle">
+          <div class="logo-inner">
+            <span class="logo-text">Neo</span>
+            <span class="logo-accent">Studio</span>
+          </div>
+        </div>
+      </div>
+      <div class="loading-progress">
+        <div class="progress-bar" id="progressBar"></div>
+        <div class="progress-text" id="progressText">0%</div>
+      </div>
+      <p>Crafting Excellence...</p>
+    </div>
+  </div>
+
+  <!-- Particle Background -->
+  <div class="particle-container" id="particleContainer"></div>
+
+  <!-- Floating Elements -->
+  <div class="floating-elements">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+    <div class="floating-shape shape-4"></div>
+    <div class="floating-shape shape-5"></div>
+     <div class="floating-shape shape-6"></div>
+    <div class="floating-shape shape-7"></div>
+    <div class="floating-shape shape-8"></div>
+    <div class="floating-shape shape-9"></div>
+    <div class="floating-shape shape-10"></div>
+  </div>
+
+  <!-- Cursor -->
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-text">Neo</span>
+        <span class="logo-accent">Studio</span>
+      </div>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Work</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-background">
+      <div class="gradient-orb orb-1"></div>
+      <div class="gradient-orb orb-2"></div>
+      <div class="gradient-orb orb-3"></div>
+      <div class="animated-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Digital Innovation Studio</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="text-reveal">We Create</span>
+          <span class="text-reveal gradient-text">Digital Magic</span>
+          <span class="text-reveal">That Converts</span>
+        </h1>
+        <p class="hero-subtitle fade-in">Transforming ideas into stunning digital experiences with cutting-edge design and seamless functionality that drives real business results.</p>
+        <div class="hero-buttons fade-in">
+          <a href="#portfolio" class="btn btn-primary btn-glow">
+            <span>View Our Work</span>
+            <i class="fas fa-arrow-right"></i>
+            <div class="btn-shine"></div>
+          </a>
+          <a href="#contact" class="btn btn-outline btn-pulse">
+            <span>Start Project</span>
+            <i class="fas fa-rocket"></i>
+          </a>
+        </div>
+        <div class="hero-features fade-in">
+          <div class="feature-item">
+            <i class="fas fa-award"></i>
+            <span>Award Winning</span>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-clock"></i>
+            <span>24/7 Support</span>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-shield-check"></i>
+            <span>Secure & Reliable</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-container">
+          <div class="floating-icon icon-1"><i class="fab fa-react"></i></div>
+          <div class="floating-icon icon-2"><i class="fab fa-node-js"></i></div>
+          <div class="floating-icon icon-3"><i class="fab fa-figma"></i></div>
+          <div class="floating-icon icon-4"><i class="fas fa-mobile-alt"></i></div>
+          <div class="floating-icon icon-5"><i class="fas fa-code"></i></div>
+          <div class="floating-icon icon-6"><i class="fab fa-aws"></i></div>
+          <div class="central-circle">
+            <div class="pulse-ring"></div>
+            <div class="pulse-ring delay-1"></div>
+            <div class="pulse-ring delay-2"></div>
+            <div class="circle-content">
+              <i class="fas fa-rocket"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stats fade-in">
+        <div class="stat">
+          <div class="stat-number" data-count="250">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-count="98">0</div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" data-count="5">0</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll Down</span>
+      <div class="mouse-scroll">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">Crafting Digital Excellence Since 2019</h2>
+      </div>
+      <div class="about-content">
+        <div class="about-text">
+          <p class="about-description">We are a team of passionate designers and developers who believe in the power of great design. Our mission is to create digital experiences that not only look stunning but also drive real business results.</p>
+          <div class="about-features">
+            <div class="feature">
+              <i class="fas fa-rocket"></i>
+              <h4>Innovation First</h4>
+              <p>We stay ahead of trends and use cutting-edge technologies to deliver exceptional results.</p>
+            </div>
+            <div class="feature">
+              <i class="fas fa-users"></i>
+              <h4>Client Focused</h4>
+              <p>Your success is our priority. We work closely with you to achieve your goals.</p>
+            </div>
+            <div class="feature">
+              <i class="fas fa-medal"></i>
+              <h4>Quality Driven</h4>
+              <p>We never compromise on quality and ensure every project meets the highest standards.</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="floating-card card-1">
+            <i class="fas fa-code"></i>
+            <span>Clean Code</span>
+          </div>
+          <div class="floating-card card-2">
+            <i class="fas fa-mobile-alt"></i>
+            <span>Responsive</span>
+          </div>
+          <div class="floating-card card-3">
+            <i class="fas fa-tachometer-alt"></i>
+            <span>Fast Loading</span>
+          </div>
+          <div class="floating-card card-4">
+            <i class="fas fa-shield-alt"></i>
+            <span>Secure</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Services</span>
+        <h2 class="section-title">What We Do Best</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-tilt>
+          <div class="service-icon">
+            <i class="fas fa-palette"></i>
+            <div class="icon-bg"></div>
+          </div>
+          <h3>UI/UX Design</h3>
+          <p>Creating intuitive and visually appealing interfaces that enhance user experience and drive engagement.</p>
+          <div class="service-features">
+            <span>Wireframing</span>
+            <span>Prototyping</span>
+            <span>User Research</span>
+          </div>
+          <div class="service-overlay"></div>
+        </div>
+        <div class="service-card" data-tilt>
+          <div class="service-icon">
+            <i class="fas fa-code"></i>
+            <div class="icon-bg"></div>
+          </div>
+          <h3>Web Development</h3>
+          <p>Building fast, secure, and scalable websites using the latest technologies and best practices.</p>
+          <div class="service-features">
+            <span>React/Vue</span>
+            <span>Node.js</span>
+            <span>Full Stack</span>
+          </div>
+          <div class="service-overlay"></div>
+        </div>
+        <div class="service-card" data-tilt>
+          <div class="service-icon">
+            <i class="fas fa-mobile-alt"></i>
+            <div class="icon-bg"></div>
+          </div>
+          <h3>Mobile Apps</h3>
+          <p>Developing native and cross-platform mobile applications that deliver exceptional user experiences.</p>
+          <div class="service-features">
+            <span>iOS</span>
+            <span>Android</span>
+            <span>React Native</span>
+          </div>
+          <div class="service-overlay"></div>
+        </div>
+        <div class="service-card" data-tilt>
+          <div class="service-icon">
+            <i class="fas fa-chart-line"></i>
+            <div class="icon-bg"></div>
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>Boosting your online presence with strategic SEO, content marketing, and social media management.</p>
+          <div class="service-features">
+            <span>SEO</span>
+            <span>Content</span>
+            <span>Analytics</span>
+          </div>
+          <div class="service-overlay"></div>
+        </div>
+        <div class="service-card" data-tilt>
+          <div class="service-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <div class="icon-bg"></div>
+          </div>
+          <h3>E-commerce</h3>
+          <p>Building powerful online stores that convert visitors into customers and drive sales growth.</p>
+          <div class="service-features">
+            <span>Shopify</span>
+            <span>WooCommerce</span>
+            <span>Custom</span>
+          </div>
+          <div class="service-overlay"></div>
+        </div>
+        <div class="service-card" data-tilt>
+          <div class="service-icon">
+            <i class="fas fa-cogs"></i>
+            <div class="icon-bg"></div>
+          </div>
+          <h3>Maintenance</h3>
+          <p>Ongoing support and maintenance to keep your digital assets running smoothly and securely.</p>
+          <div class="service-features">
+            <span>Updates</span>
+            <span>Security</span>
+            <span>Support</span>
+          </div>
+          <div class="service-overlay"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Our Latest Work</h2>
+      </div>
+      <div class="portfolio-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="mobile">Mobile App</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+      </div>
+      <div class="portfolio-grid" id="portfolioGrid">
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop" alt="E-commerce Platform">
+            <div class="portfolio-overlay">
+              <div class="portfolio-content">
+                <h4>E-commerce Platform</h4>
+                <p>Modern online store with advanced features</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link"><i class="fas fa-eye"></i></a>
+                  <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Web Design</span>
+            <h4>E-commerce Platform</h4>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="mobile">
+          <div class="portfolio-image">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" alt="Fitness App">
+            <div class="portfolio-overlay">
+              <div class="portfolio-content">
+                <h4>Fitness Tracking App</h4>
+                <p>iOS & Android fitness companion</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link"><i class="fas fa-eye"></i></a>
+                  <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Mobile App</span>
+            <h4>Fitness Tracking App</h4>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="branding">
+          <div class="portfolio-image">
+            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=400&fit=crop" alt="Brand Identity">
+            <div class="portfolio-overlay">
+              <div class="portfolio-content">
+                <h4>Tech Startup Branding</h4>
+                <p>Complete brand identity design</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link"><i class="fas fa-eye"></i></a>
+                  <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Branding</span>
+            <h4>Tech Startup Branding</h4>
+          </div>
+        </div>
+        <div class="portfolio-item" data-category="web">
+          <div class="portfolio-image">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop" alt="SaaS Platform">
+            <div class="portfolio-overlay">
+              <div class="portfolio-content">
+                <h4>SaaS Dashboard</h4>
+                <p>Analytics and management platform</p>
+                <div class="portfolio-links">
+                  <a href="#" class="portfolio-link"><i class="fas fa-eye"></i></a>
+                  <a href="#" class="portfolio-link"><i class="fas fa-external-link-alt"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-category">Web Design</span>
+            <h4>SaaS Dashboard</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+      <div class="testimonials-carousel" id="testimonialsCarousel">
+        <div class="testimonial-card active">
+          <div class="testimonial-content">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>"NeoStudio transformed our digital presence completely. Their attention to detail and innovative approach resulted in a 300% increase in our online conversions."</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="John Smith">
+            </div>
+            <div class="author-info">
+              <h4>John Smith</h4>
+              <span>CEO, TechVenture</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-content">
+            <div class="testimonial-stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <p>"Working with NeoStudio was an absolute pleasure. They delivered beyond our expectations and the results speak for themselves. Highly recommended!"</p>
+          </div>
+          <div class="testimonial-author">
+            <div class="author-avatar">
+              <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face" alt="Sarah Johnson">
+            </div>
+            <div class="author-info">
+              <h4>Sarah Johnson</h4>
+              <span>Founder, Creative Agency</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-nav">
+        <button class="nav-btn prev-btn" id="prevTestimonial">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="nav-btn next-btn" id="nextTestimonial">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's Create Something Amazing</h2>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Ready to start your project?</h3>
+          <p>We'd love to hear about your project and discuss how we can help bring your vision to life.</p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <div class="method-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="method-info">
+                <h4>Email Us</h4>
+                <span>hello@neostudio.com</span>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="method-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div class="method-info">
+                <h4>Call Us</h4>
+                <span>+1 (555) 123-4567</span>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="method-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="method-info">
+                <h4>Visit Us</h4>
+                <span>123 Design Street, Creative City</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" name="name" required>
+            <label for="name">Full Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" required>
+            <label for="email">Email Address</label>
+          </div>
+          <div class="form-group">
+            <select id="service" name="service" required>
+              <option value="">Select Service</option>
+              <option value="web-design">Web Design</option>
+              <option value="web-development">Web Development</option>
+              <option value="mobile-app">Mobile App</option>
+              <option value="branding">Branding</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <label for="message">Project Details</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-text">Neo</span>
+            <span class="logo-accent">Studio</span>
+          </div>
+          <p>Creating digital experiences that inspire and convert. Your success is our passion.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="link-group">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#services">UI/UX Design</a></li>
+              <li><a href="#services">Web Development</a></li>
+              <li><a href="#services">Mobile Apps</a></li>
+              <li><a href="#services">Digital Marketing</a></li>
+            </ul>
+          </div>
+          <div class="link-group">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#portfolio">Portfolio</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="link-group">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+              <li><a href="#">Support</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> NeoStudio. All rights reserved. Crafted with ❤️</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
